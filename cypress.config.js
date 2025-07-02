@@ -13,7 +13,8 @@ module.exports = defineConfig({
     experimentalWebKitSupport: true,
     specPattern: 'cypress/e2e/**/*.cy.ts',
     supportFile: 'cypress/support/e2e.ts',
-    baseUrl: 'https://goodbudget.com'
+    baseUrl: 'https://shop.kollex.de',
+    testIsolation: false
     //chromeWebSecurity: false
   },
   screenshotOnRunFailure: true,
@@ -25,5 +26,5 @@ module.exports = defineConfig({
     html: false,
     json: true,
     reportDir: 'cypress/reports'
-  }
+  },
 })

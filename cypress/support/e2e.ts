@@ -15,3 +15,12 @@
 
 // Import commands.js using ES2015 syntax:
 import './commands'
+
+before(() => {
+    // Reset cookies and storage before the first test run
+    cy.clearCookies()
+    cy.clearLocalStorage()
+    cy.window().then((win) => {
+        win.sessionStorage.clear()
+    })
+})

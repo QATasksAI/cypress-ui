@@ -1,5 +1,5 @@
 declare namespace Cypress {
-    interface Chainable {
-        //TODO
-    }
+  interface Chainable {
+    login(): Chainable<void>;
+  }
 }
