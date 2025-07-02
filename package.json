@@ -5,8 +5,7 @@
   "scripts": {
     "cy:open": "cypress open",
     "cy:run": "cypress run",
-    "cy:run:chromium": "cypress run --browser chromium --reporter mochawesome",
-    "cy:run:firefox": "cypress run --browser firefox --reporter mochawesome",
+    "cy:run:chrome": "cypress run --browser chrome --reporter mochawesome",
     "prettier-format": "prettier --config .prettierrc '**/*.ts' --write",
     "report:clean": "rm -rf cypress/reports && mkdir -p cypress/reports/html",
     "report:open": "open cypress/reports/html/report.html",

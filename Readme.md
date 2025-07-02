@@ -4,12 +4,12 @@
 
 ## ✨ Features
 ### 🔍 Manual "Exploratory" testing
-- 🧪 [Exploratory testing - ordering flow](todo)
+- 🧪 [Exploratory testing - add customer flow](cypress/e2e/add-customer-flow.cy.ts)
 - 🧪 [Bug report](todo)
 
 ### 🤖 E2E Automation:
 - 💻 [UI tests](/cypress/e2e/ui)
-    - 🔐 [Ordering flow](todo)
+    - 🔐 [Customer flow](todo)
 
 ### 📊 HTML-Report in GH-Actions
 - 🧪 [Chrome test result](https://github.com/Ebazhanov/cypress-ui/actions/workflows/chrome.yml)

@@ -22,7 +22,7 @@ jobs:
         run: npm ci
 
       - name: 🧪 Run Cypress Tests
-        run: npm run cy:run:chromium
+        run: npm run cy:run:chrome
 
       - name: 📸 Upload Cypress Screenshots (on failure)
         if: failure()
