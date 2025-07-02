@@ -14,8 +14,8 @@ module.exports = defineConfig({
     specPattern: 'cypress/e2e/**/*.cy.ts',
     supportFile: 'cypress/support/e2e.ts',
     baseUrl: 'https://shop.kollex.de',
-    testIsolation: false
-    //chromeWebSecurity: false
+    testIsolation: false,
+    watchForFileChanges: false,
   },
   screenshotOnRunFailure: true,
   video: true,
