@@ -3,13 +3,12 @@
 [![Chromium Tests](https://github.com/Ebazhanov/cypress-ui/actions/workflows/chrome.yml/badge.svg?branch=main)](https://github.com/Ebazhanov/cypress-ui/actions/workflows/chrome.yml)
 
 ## ✨ Features
-### 🔍 Manual "Exploratory" testing
-- 🧪 [Exploratory testing - add customer flow](cypress/e2e/add-customer-flow.cy.ts)
-- 🧪 [Bug report](todo)
+### "Exploratory" testing results
+- 🧪 [Bug issues tracker](https://www.notion.so/Bug-Tracker-2248472925bb80c8bc35f0c749f88062)
 
 ### 🤖 E2E Automation:
-- 💻 [UI tests](/cypress/e2e/ui)
-    - 🔐 [Customer flow](todo)
+- 💻 [UI tests]
+    - 🔐 [Place an Order flow](cypress/e2e/place-an-order.cy.ts)
 
 ### 📊 HTML-Report in GH-Actions
 - 🧪 [Chrome test result](https://github.com/Ebazhanov/cypress-ui/actions/workflows/chrome.yml)
